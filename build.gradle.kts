@@ -7,7 +7,7 @@ plugins {
     kotlin("jvm") version "2.5.0"
     kotlin("plugin.serialization") version "2.5.0"
     application
-    id("org.jetbrains.dokka") version "2.3.0"
+    id("org.jetbrains.dokka") version "2.3.1"
     id("io.gitlab.arturbosch.detekt") version "1.23.8"
     id("com.gradleup.shadow") version "9.6.1"
     id("com.github.spotbugs") version "6.5.15"
