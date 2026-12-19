@@ -13,7 +13,7 @@ plugins {
     id("com.github.spotbugs") version "6.5.15"
     id("com.github.jk1.dependency-license-report") version "3.1.6"
     id("com.diffplug.spotless") version "8.12.0"
-    id("org.jlleitschuh.gradle.ktlint") version "15.0.0"
+    id("org.jlleitschuh.gradle.ktlint") version "15.0.1"
     jacoco
     `maven-publish`
     signing
